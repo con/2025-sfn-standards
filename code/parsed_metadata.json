@@ -1,0 +1,218 @@
+{
+  "authors": [
+    {
+      "name": "R\u00fcbel, Oliver",
+      "affiliation": "Lawrence Berkeley National Laboratory",
+      "orcid": "0000-0001-9902-1984"
+    },
+    {
+      "name": "Baker, Cody C.",
+      "affiliation": "Dartmouth College"
+    },
+    {
+      "name": "Boline, Jyl",
+      "affiliation": "Informed Minds Inc."
+    },
+    {
+      "name": "Bouchard, Kristofer",
+      "affiliation": "Informed Minds Inc."
+    },
+    {
+      "name": "Davison, Andrew P.",
+      "affiliation": "Universit\u00e9 Paris-Saclay"
+    },
+    {
+      "name": "de Vries, Saskia",
+      "affiliation": "Allen Institute for Neural Dynamics"
+    },
+    {
+      "name": "Dichter, Ben",
+      "affiliation": "CatalystNeuro"
+    },
+    {
+      "name": "Fedorov, Andrey",
+      "affiliation": "Brigham and Women's Hospital"
+    },
+    {
+      "name": "Ghosh, Satrajit S.",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Gillespie, Tom",
+      "affiliation": "University of California San Diego"
+    },
+    {
+      "name": "Grethe, Jeffrey S.",
+      "affiliation": "University of California San Diego"
+    },
+    {
+      "name": "Guittari, Nicole",
+      "affiliation": "Johns Hopkins University Applied Physics Laboratory"
+    },
+    {
+      "name": "Hatton, Sean N.",
+      "affiliation": "University of California San Diego"
+    },
+    {
+      "name": "Johnson, Erik",
+      "affiliation": "Johns Hopkins University Applied Physics Laboratory"
+    },
+    {
+      "name": "Keator, David",
+      "affiliation": "University of California Irvine"
+    },
+    {
+      "name": "Kennedy, David N.",
+      "affiliation": "University of Massachusetts Chan Medical School"
+    },
+    {
+      "name": "Ly, Ryan",
+      "affiliation": "Informed Minds Inc."
+    },
+    {
+      "name": "Markiewicz, Christopher J.",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Najafi, Peyman",
+      "affiliation": "Universit\u00e9 Paris-Saclay"
+    },
+    {
+      "name": "Nichols, Stephen",
+      "affiliation": "GE HealthCare"
+    },
+    {
+      "name": "Pestilli, Franco",
+      "affiliation": "The University of Texas at Austin"
+    },
+    {
+      "name": "Poline, Jean-Baptiste",
+      "affiliation": "McGill University"
+    },
+    {
+      "name": "Prince, Samuel",
+      "affiliation": "Lawrence Berkeley National Laboratory"
+    },
+    {
+      "name": "Robbins, Kay A.",
+      "affiliation": "University of Texas at San Antonio"
+    },
+    {
+      "name": "Rorden, Chris",
+      "affiliation": "University of South Carolina"
+    },
+    {
+      "name": "Kline Struhl, Mathias",
+      "affiliation": "Massachusetts Institute of Technology"
+    },
+    {
+      "name": "Tregoning, Nile E.S.",
+      "affiliation": "Johns Hopkins University Applied Physics Laboratory"
+    },
+    {
+      "name": "Tyson, Adam L.",
+      "affiliation": "University College London"
+    },
+    {
+      "name": "Wachtler, Thomas",
+      "affiliation": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen"
+    },
+    {
+      "name": "Wester, Brian",
+      "affiliation": "Johns Hopkins University Applied Physics Laboratory"
+    },
+    {
+      "name": "Yi, Helen",
+      "affiliation": "Johns Hopkins University Applied Physics Laboratory"
+    },
+    {
+      "name": "Zehl, Lyuba",
+      "affiliation": "EBRAINS AISBL"
+    },
+    {
+      "name": "Zhuang, Kaiwen",
+      "affiliation": "Lawrence Berkeley National Laboratory"
+    },
+    {
+      "name": "Halchenko, Yaroslav",
+      "affiliation": "Dartmouth College",
+      "orcid": "0000-0003-3456-2493"
+    }
+  ],
+  "grants": [
+    {
+      "grant": "NIH #1U24MH136628",
+      "description": "NIH #1U24MH136628 BBQS AI Resource and Data Coordinating Center (BARD.CC)"
+    },
+    {
+      "grant": "NIH #1R24MH117295",
+      "description": "NIH #1R24MH117295 DANDI: Distributed Archives for Neurophysiology Data Integration"
+    },
+    {
+      "grant": "NIH #2R24DA064430",
+      "description": "NIH #2R24DA064430 EMBER: Ecosystem for Multimodal Brain-behavior Experimentation and Research"
+    },
+    {
+      "grant": "NIH #2R24MH117179-06",
+      "description": "NIH #2R24MH117179-06 OpenNeuro: An open archive for analysis and sharing of BRAIN Initiative data"
+    },
+    {
+      "grant": "NIH #1RF1MH132747-01",
+      "description": "NIH #1RF1MH132747-01 Psych-DS: A FAIR data standard for behavioral datasets"
+    },
+    {
+      "grant": "NIH #3OT2OD030541",
+      "description": "NIH #3OT2OD030541 K-CORE: Curation and Knowledge Management for SPARC"
+    },
+    {
+      "grant": "NIH #U24NS120057",
+      "description": "NIH #U24NS120057 Advancing Standardization of Neurophysiology Data Through Dissemination of NWB"
+    },
+    {
+      "grant": "NIH #U24NS140384",
+      "description": "NIH #U24NS140384 BRAIN CONNECTS: The Axonal Projectome EXchange (APEX)"
+    },
+    {
+      "grant": "NIH #R01MH126699",
+      "description": "NIH #R01MH126699 A community-driven development of the brain imaging data standard (BIDS) to describe macroscopic brain connections"
+    },
+    {
+      "grant": "NIH #UM1NS132207",
+      "description": "NIH #UM1NS132207 BRAIN CONNECTS: Center for Mesoscale Connectomics"
+    },
+    {
+      "grant": "Grant Agreement No. 101147319",
+      "description": "European Union's Research and Innovation Program Horizon Europe under Grant Agreement No. 101147319 (EBRAINS 2.0, openMINDS)"
+    },
+    {
+      "grant": "NIH #RF1MH133701",
+      "description": "NIH #RF1MH133701 Extending ezBIDS, NiiVue and dcm2niix for user-friendly cloud-based integration and visualization"
+    },
+    {
+      "grant": "NIH #R24MH114785",
+      "description": "NIH #R24MH114785 BossDB: Brain Observatory Storage Service and Database"
+    }
+  ],
+  "references": [
+    {
+      "citation": "Eke, Damian O., et al. \"International data governance for neuroscience.\" Neuron 110.4 (2022): 600-612. https://doi.org/10.1016/j.neuron.2021.11.017",
+      "doi": "10.1016/j.neuron.2021.11.017"
+    },
+    {
+      "citation": "M. E. Martone, \"The past, present and future of neuroscience data sharing: a perspective on the state of practices and infrastructure for FAIR.\" Frontiers in Neuroinformatics 17 (2024): 1276407, https://doi.org/10.3389/fninf.2023.1276407",
+      "doi": "10.3389/fninf.2023.1276407"
+    },
+    {
+      "citation": "Subash, Priyanka, et al. \"A comparison of neuroelectrophysiology databases.\" Scientific data 10.1 (2023): 719. https://doi.org/10.1038/s41597-023-02614-0",
+      "doi": "10.1038/s41597-023-02614-0"
+    },
+    {
+      "citation": "R. A. Poldrack, et al. \"The past, present, and future of the brain imaging data structure (BIDS).\" Imaging Neuroscience 2 (2024): 1-19, https://doi.org/10.1162/imag_a_00103",
+      "doi": "10.1162/imag_a_00103"
+    },
+    {
+      "citation": "O. R\u00fcbel et al. \"The Neurodata Without Borders ecosystem for neurophysiological data science.\" Elife 11 (2022): e78362. https://doi.org/10.7554/eLife.78362",
+      "doi": "10.7554/eLife.78362"
+    }
+  ]
+}
