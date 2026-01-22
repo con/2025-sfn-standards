@@ -22,7 +22,7 @@ def update_zenodo_draft(token, metadata, dry_run=False):
     headers = {
         "Content-Type": "application/json",
         "Authorization": f"Bearer {token}",
-        "User-Agent": "2025-sfn-standards-updater/1.0"
+        "User-Agent": "2025-sfn-standards/0.20260122.0 (https://github.com/con/2025-sfn-standards)"
     }
 
     if dry_run:
